@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Página Personal</title>
+
+  <!-- Hojas de estilo -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="main-header">
+    <div class="logo">Estamos Para Ti</div>
+    <nav class="main-nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#multimedia">Multimedia</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- SECCIÓN HERO -->
+  <section id="inicio" class="hero">
+    <h1>Bienvenidos a HOME VIBES</h1>
+    <p>Diseña el espacio que amas.</p>
+    <button id="hero-btn">Deseo más información</button>
+
+    <!-- LISTA 1 -->
+    <h3 style="margin-top: 25px;">¿Qué encontrarás aquí?</h3>
+    <ul>
+      <li>Inspiración para diseño de interiores</li>
+      <li>Servicios personalizados</li>
+      <li>Proyectos con estilo moderno</li>
+    </ul>
+  </section>
+
+  <!-- SECCIÓN SERVICIOS -->
+  <section id="servicios" class="servicios">
+    <h2>Nuestros Servicios</h2>
+
+    <div class="cards-container">
+
+      <div class="card">
+        <h3>🎨 Diseño Interior</h3>
+        <p>Dale vida y estilo a tus espacios.</p>
+        <img src="img/ima.jpg" alt="Diseño de interiores">
+      </div>
+
+      <div class="card">
+        <h3>🪴 Decoración</h3>
+        <p>Detalles que hacen la diferencia.</p>
+       <img src="img/colores.jpg" alt="Decoración de espacios">
+      </div>
+
+      <div class="card">
+        <h3>💻 Asesoría Online</h3>
+        <p>Ideas y guía desde donde estés.</p>
+        <img class="asesoria-img" src="img/asesoria.jpg" alt="Asesoría">
+
+      </div>
+
+    </div>
+
+    <!-- TABLA 4x4 -->
+    <h3 style="margin-top: 40px;">Planes y características</h3>
+
+    <table border="1" cellpadding="8" cellspacing="0">
+      <thead>
+        <tr>
+          <th>Plan</th>
+          <th>Duración</th>
+          <th>Precio</th>
+          <th>Beneficio</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Básico</td>
+          <td>1 mes</td>
+          <td>S/ 50</td>
+          <td>Asesoría inicial</td>
+        </tr>
+        <tr>
+          <td>Estándar</td>
+          <td>3 meses</td>
+          <td>S/ 120</td>
+          <td>Bocetos personalizados</td>
+        </tr>
+        <tr>
+          <td>Premium</td>
+          <td>6 meses</td>
+          <td>S/ 220</td>
+          <td>Diseño completo</td>
+        </tr>
+        <tr>
+          <td>VIP</td>
+          <td>1 año</td>
+          <td>S/ 390</td>
+          <td>Atención prioritaria</td>
+        </tr>
+      </tbody>
+    </table>
+
+  <!-- SECCIÓN MULTIMEDIA -->
+  <section id="multimedia">
+    <h2>Multimedia</h2>
+
+    <article>
+      <h3>Video</h3>
+      <video src="video/video.mp4" width="350" controls></video>
+    </article>
+
+    <article>
+      <h3>Audio</h3>
+      <audio src="audio/musica.mp3" controls></audio>
+    </article>
+  </section>
+
+
+    <!-- LISTA 2 -->
+    <h3>Beneficios adicionales</h3>
+    <ol>
+      <li>Atención personalizada</li>
+      <li>Actualizaciones de diseño</li>
+      <li>Acceso a recursos exclusivos</li>
+    </ol>
+
+  </section>
+
+  <!-- SECCIÓN MARCA PERSONAL -->
+  <section id="marca-personal">
+    <h1 class="nombre">CLARES JIMENEZ</h1>
+    <h3 class="slogan">Mi visión es crecer como profesional en Diseño de Interiores</h3>
+
+    <div class="card-identidad">
+      <img src="img/foto.jpg" class="foto-identidad" alt="Foto del estudiante">
+
+      <p class="descripcion">
+        Soy parte del proyecto Home Vives, dedicado al Diseño de Interiores.
+        Me apasiona crear espacios modernos, funcionales y estéticos.
+        Busco mejorar mis habilidades aprendiendo nuevas herramientas digitales
+        y técnicas de diseño innovadoras.
+      </p>
+    </div>
+  </section>
+
+ 
+
+  <!-- SECCIÓN CONTACTO -->
+  <section id="contacto" class="contacto">
+    <h2>Contáctanos</h2>
+
+    <form class="contact-form">
+      <label>Nombre:
+        <input type="text" name="nombre" required>
+      </label>
+
+      <label>Correo:
+        <input type="email" name="correo" required>
+      </label>
+
+      <label>Teléfono:
+        <input type="tel" name="telefono" required>
+      </label>
+
+      <label>Mensaje:
+        <textarea name="mensaje" rows="4" required></textarea>
+      </label>
+
+      <button type="submit" id="enviar-btn">Enviar mensaje</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="main-footer">
+    <hr>
+    <p>© 2025 HOME VIBES - Página creada por <strong>Clares Jimenez</strong>.</p>
+  </footer>
+
+  <!-- SCRIPT -->
+  <script src="script.js"></script>
+
+</body>
+</html>

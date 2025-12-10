@@ -1,0 +1,407 @@
+/* =================== IMPORTAR FUENTE =================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@600&display=swap');
+
+/* =================== RESETEO =================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =================== BODY =================== */
+body {
+  background-image: url("img/fondo.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+
+  font-family: 'Poppins', sans-serif;
+  color: #faeeee;
+}
+
+/* Capa semitransparente */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-color: rgba(255, 255, 255, 0.65);
+  z-index: -1;
+}
+
+/* =================== HEADER =================== */
+.main-header {
+  width: 100%;
+  background: rgba(255, 182, 251, 0.7);
+  backdrop-filter: blur(6px);
+  color: #d389c3;
+  padding: 16px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  position: sticky;
+  top: 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.main-header .logo {
+  font-family: 'Dancing Script', cursive;
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #6b016b;
+}
+
+.main-nav a {
+  color: #000;
+  margin-left: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.main-nav a:hover {
+  color: #6b016b;
+  text-shadow: 1px 1px 6px rgba(141, 20, 131, 0.8);
+}
+
+/* =================== HERO =================== */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 3rem;
+  color: #6b016b;
+  text-shadow: 2px 2px 8px rgba(229, 136, 241, 0.7);
+}
+
+.hero p {
+  font-size: 1.1rem;
+  margin: 10px auto 20px auto;
+  max-width: 600px;
+  color: #6b016b;
+}
+
+.hero button {
+  padding: 12px 24px;
+  background-color: #d86bd8;
+  color: #121213;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.hero button:hover {
+  transform: scale(1.05);
+  background-color: #e9e2e6;
+}
+
+/* =================== SERVICIOS =================== */
+.servicios {
+  padding: 60px 20px;
+  background-image: url("img/rosa.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.servicios h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: #1a021a;
+  margin-bottom: 30px;
+  font-family: 'Dancing Script', cursive;
+}
+
+.cards-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background: #fff;
+  width: 280px;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card h3 {
+  color: #6b016b;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.asesoria-img {
+  width: 250px;     /* tamaño deseado */
+  border-radius: 12px;  /* opcional */
+}
+
+.asesoria-img {
+  width: 100%;
+  max-width: 300px;  /* límite */
+  height: auto;
+}
+
+/* ==================== MULTIMEDIA ==================== */
+
+#multimedia {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(6px);
+  padding: 40px 20px;
+  border-radius: 15px;
+}
+
+
+#multimedia h2 {
+  font-size: 2rem;
+  margin-bottom: 25px;
+  color: #3f0352;
+  font-weight: 600;
+}
+
+/* Cada artículo (Imagen, Video, Audio) */
+#multimedia article {
+  background: rgb(241, 223, 240);
+  padding: 20px;
+  margin: 20px auto;
+  width: 90%;
+  max-width: 450px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(243, 159, 229, 0.08);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+#multimedia article:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(220, 181, 238, 0.12);
+}
+
+#multimedia h3 {
+  margin-bottom: 15px;
+  color: #444;
+  font-weight: 500;
+}
+
+/* Imagen, video y audio */
+#multimedia img,
+#multimedia video {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+#multimedia audio {
+  width: 100%;
+  margin-top: 10px;
+}
+
+/* ==================== TABLA ELEGANTE ==================== */
+table {
+  width: 100%;
+  max-width: 700px;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background: #e9d5f0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(241, 237, 241, 0.1);
+}
+
+table thead {
+  background-color: #f8e1fa;
+  color: rgb(54, 25, 107);
+}
+
+table th, table td {
+  padding: 12px;
+  text-align: center;
+  font-size: 15px;
+}
+
+table tr:nth-child(even) {
+  background-color: #ebc0e7;
+}
+
+table tr:hover {
+  background-color: #37075e;
+  transition: 0.3s ease;
+}
+
+/* Título de la tabla */
+h3 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+
+/* ==================== LISTA ELEGANTE ==================== */
+ol {
+  max-width: 600px;
+  margin: 20px auto;
+  padding-left: 20px;
+  background: #f1eff3;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(123, 8, 230, 0.1);
+}
+
+ol li {
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #180227;
+}
+
+ol li::marker {
+  color: #1a032e;
+  font-weight: bold;
+}
+
+/* =================== MARCA PERSONAL =================== */
+#marca-personal {
+  padding: 50px 20px;
+  /* AGREGA AQUÍ LA IMAGEN DE FONDO QUE QUIERAS */
+  background-image: url("img/fondo2.jpg"); /* ← cambia el nombre */
+  background-size: cover;
+  background-position: center;
+}
+
+.nombre {
+  font-size: 55px;
+  font-weight: 700;
+  text-align: center;
+  color: #c77fe4;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.slogan {
+  text-align: center;
+  color: #5d4f5d;
+  font-size: 22px;
+  font-style: italic;
+  margin-bottom: 40px;
+}
+
+.card-identidad {
+  background: rgba(241, 225, 240, 0.95);
+  width: 380px;
+  padding: 30px;
+  margin: 0 auto;
+  border-radius: 20px;
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.foto-identidad {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #007bff;
+  margin-bottom: 15px;
+}
+
+.descripcion {
+  color: #333;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* =================== CONTACTO =================== */
+.contacto {
+  background-color: rgba(227, 189, 236, 0.9);
+  padding: 60px 20px;
+}
+
+.contacto h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-family: 'Dancing Script', cursive;
+  color: #1f041f;
+}
+
+.contact-form {
+  max-width: 400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #392b3b;
+}
+
+.contact-form button {
+  background-color: #ce65f8;
+  padding: 12px;
+  color: #140314;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.contact-form button:hover {
+  background-color: #a43da4;
+  transform: scale(1.05);
+}
+
+.estado-envio {
+  text-align: center;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* =================== FOOTER =================== */
+.main-footer {
+  background-color: #e9abe6;
+  color: #838181;
+  text-align: center;
+  padding: 20px;
+}
+
+/* =================== RESPONSIVE =================== */
+@media (max-width: 600px) {
+
+  .main-header {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .cards-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+}
